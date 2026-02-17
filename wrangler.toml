@@ -1,0 +1,7 @@
+name = "avi-security-api"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+account_id = "7541fdb45550333e1780c9dc0ffe594e"
+
+[env.production]
+vars = { ENVIRONMENT = "production" }
